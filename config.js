@@ -3,6 +3,3 @@ module.exports = {
     port: process.env.PORT || 5050,
     secret: process.env.JWT_SECRET
 };
-
-
-
